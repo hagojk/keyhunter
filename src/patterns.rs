@@ -1305,7 +1305,7 @@ pub fn get_all_patterns() -> Vec<(&'static str, &'static str, &'static str)> {
         ("MariaDB", r"mariadb://...", "mariadb://..."),
         ("SQL Server", r"mssql://...", "mssql://..."),
         ("CockroachDB", r"cockroachdb://...", "cockroachdb://..."),
-        ("Database URL", r"DATABASE_URL="<scheme>://..."", "DATABASE_URL="postgresql://...""),
+        ("Database URL", r#"DATABASE_URL=<scheme>://..."#, "DATABASE_URL=postgresql://..."),
         ("JDBC Database URL", r"jdbc:<driver>://...", "jdbc:postgresql://..."),
         // Other
         ("Firebase", r"AAAA...:...", "AAAA...:..."),
